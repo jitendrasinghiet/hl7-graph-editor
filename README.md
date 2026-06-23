@@ -8,6 +8,8 @@
 A production-quality React + TypeScript web application for **visually parsing, editing, validating, and regenerating HL7 v2 messages** using an interactive graph-based UI. Perfect for healthcare IT professionals, HL7 developers, and healthcare data engineers.
 
 ## 📸 Screenshots
+<img width="1896" height="767" alt="image" src="https://github.com/user-attachments/assets/84b45021-a3f3-47b7-a236-170ec3396b5d" />
+
 
 ### Main Editor Interface
 Three-panel resizable layout with real-time bidirectional sync:
